@@ -33,6 +33,7 @@ Other Experience
 ======
 * Young Editor
   * Digital Communications and Networks
+  * 通信学报
 * Guest Editor
   * Space: Science & Technology 
     * Towards Space-Air-Ground Information Network: Next Frontier for Wireless Communications
