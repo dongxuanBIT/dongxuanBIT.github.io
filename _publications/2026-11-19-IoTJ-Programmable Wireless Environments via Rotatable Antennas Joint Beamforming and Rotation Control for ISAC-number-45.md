@@ -6,7 +6,7 @@ permalink: /publication/2026-11-19-IoTJ-Programmable Wireless Environments via R
 excerpt: 'This paper investigates an RA-enabled ISAC system that serves multiple users and senses multiple targets simultaneously.'
 date: 2026-11-19
 venue: 'IEEE Transactions on Wireless Communications'
-paperurl: 'http://dongxuanBIT.github.io/files/xx.pdf'
+paperurl: 'http://dongxuanBIT.github.io/files/J45_Programmable_Wireless_Environments_via_Rotatable_Antennas_Joint_Beamforming_and_Rotation_Control_for_ISAC.pdf'
 citation: 'F. Zhao, D. He, X. Xia, and H. Hou, &quot;Programmable Wireless Environments via Rotatable Antennas: Joint Beamforming and Rotation Control for ISAC,&quot; <i> IEEE Internet Things J.</i>, Early Access, 2026.'
 ---
 
